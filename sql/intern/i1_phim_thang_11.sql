@@ -1,0 +1,6 @@
+-- I1. Phim khởi chiếu trong tháng 11/2026 (xem đề). Viết MỘT câu SELECT bên dưới, kết thúc bằng dấu ;
+SELECT id, title, genre, duration_min, age_rating, release_date
+FROM movies
+WHERE release_date >= '2026-11-01'
+  AND release_date < '2026-12-01'
+ORDER BY release_date, id;
